@@ -1,0 +1,8 @@
+# PyTorch: keep your existing CUDA build (e.g. 2.11.0+cu128 for the RTX 5090); do not reinstall it from here
+transformers>=4.45
+sentence-transformers>=3.0
+rank_bm25>=0.2.2
+numpy
+scikit-learn
+matplotlib
+datasets          # optional: only for --query-source t2 (T2-RAGBench reformulated questions)

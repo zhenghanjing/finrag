@@ -1,0 +1,11 @@
+# downloaded data, model caches and large run outputs (re-created by the scripts)
+data/
+runs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+# keep the small result tables and figures, but not scratch output
+results/*.csv
